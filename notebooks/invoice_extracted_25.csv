@@ -1,0 +1,26 @@
+invoice_number,invoice_date,seller,client,tax_ids,iban,source_id
+40378170,10/15/2012,"Patel, Thompson and Montgomery","Jackson, Odonnell and Jackson","['958-74-3511', '998-87-7723']",GB77WRBQ31965128414006,train:0
+61356291,09/06/2012,"Chapman, Kim and Green",Rodriguez-Stevens,"['949-84-9105', '939-98-8477']",GB50ACIE59715038217063,train:1
+95611677,07/19/2016,Franco Group,Johnson Group,"['973-97-5084', '952-81-0165']",GB95MPFV88552069556163,train:3
+26020078,11/19/2019,"Johnson, Coleman and Mccarthy","Ochoa, Crane and Johnston","['944-91-8763', '942-86-9388']",GB93YUAY48784201603098,train:4
+42485588,03/15/2012,Zuniga and Sons,Knight-Brown,"['923-88-8185', '970-99-7937']",GB47NOKI45420514797164,train:5
+94689364,01/12/2015,"Schwartz, Flynn and Jackson",Wilson PLC,"['943-70-0376', '963-73-0110']",GB67GYBL21403855924419,train:6
+33137636,07/20/2015,Mckenzie PLC,Schultz PLC,"['989-72-9794', '993-86-5833']",GBO5ZUCN48071007458396,train:33
+22537855,07/03/2013,"Barton, Garcia and Richards","Wilson, Wagner and Newman","['945-96-2248', '961-85-8571']",GB98FOPY29496953726939,train:59
+15665127,11/03/2020,Greene Ltd,"Cruz, Martinez and Jones","['928-81-0532', '929-70-8255']",GB59TOAH68983697464363,train:80
+65507091,07/30/2014,"Pacheco, Simmons and Coleman",Hensley LLC,"['989-80-0526', '994-77-3638']",GB37LLXC27152919375463,train:105
+19136863,11/15/2013,Lewis Group,"Avila, Garcia and Murray","['952-77-9653', '905-92-7797']",GB61X0X025249384522530,train:125
+39760888,07/20/2017,Williamson-Rogers,Yates and Sons,"['968-74-1503', '908-84-3278']",GB51ROKZ76547758479639,train:145
+43846862,01/10/2017,Phillips PLC,"Elliott, Moreno and Garcia","['950-85-9169', '941-78-0381']",GB32TDGW94197567592729,train:166
+95894022,07/17/2014,"Wilson, Sullivan and Lucas","Cruz, Miller and Brown","['992-80-4529', '918-95-5005']",GB80KWBT86155093352271,train:188
+60050779,08/10/2020,Garcia-Olson,Phillips-Bradford,"['995-76-9384', '941-83-5191']",GB46UUZU91627212711325,train:210
+88072177,02/08/2019,White Group,Cruz-Clark,"['931-97-7743', '953-90-5265']",GB830JQP12864164258940,train:235
+35797032,10/06/2015,Todd PLC,"Davis, Henderson and Nguyen","['925-85-3640', '960-83-3312']",GB591IZKU05232884478559,train:258
+49166171,02/21/2021,Stanton PLC,Davis-Jackson,"['941-96-5774', '942-80-1437']",GB64WQXZ66580327062077,train:277
+24119502,07/14/2019,Harrison-Pierce,Reeves-Holder,"['925-71-7984', '928-84-1675']",GB96MICZ54927245864726,train:297
+46916101,04/28/2013,"Ballard, Wang and Keller","Heath, Gonzalez and Henderson","['961-88-9527', '927-79-0644']",GB50FHRJ76828594410969,train:322
+65809258,10/03/2014,West PLC,Lyons and Sons,"['907-96-3284', '921-84-9861']",GB43UBZY01685476660728,train:341
+94166183,08/24/2019,West-Hodges,Simmons Inc,"['901-78-5388', '954-94-9932']",GB10BXID06957659376976,train:362
+28248186,06/03/2018,Robinson Group,Barton-Higgins,"['955-94-0970', '971-95-7428']",GB85CZLF00079861232359,train:381
+86780085,08/23/2011,Walters-Hall,"Kirk, Collins and Henson","['910-88-8260', '984-91-8529']",GB30ZZZM66374557209013,train:403
+94914402,05/25/2016,"Hines, Stevens and Wong","Gonzalez, Martin and Hamilton","['971-900-7409', '979-72-1317']",GB17VCKB95228636038037,train:424
